@@ -91,6 +91,7 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 * [Serenity](https://github.com/SerenityJS/serenity) - A Minecraft Bedrock Edition Server Software
 * [Steadfast2](https://github.com/Hydreon/Steadfast2.git) - Minecraft PE Server Software.
 * [StoneServer](https://github.com/codehz/StoneServer.git) - A modded minecraft bedrock edition server.
+* [velors](https://github.com/EXBYPIXEL/VeloRS.git) - Fast, multithreaded Minecraft Bedrock (MCBE) server software in Rust for Android, Windows and Linux, with a plugin API.
 * [Voxelwind](https://github.com/voxelwind/voxelwind.git) - The high-performance Minecraft: Pocket Edition server (in development)
 
 
